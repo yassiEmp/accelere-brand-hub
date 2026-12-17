@@ -1,0 +1,23 @@
+/* Tailwind v4 · @import "tailwindcss"; @import "./accelere.tailwind.css"; */
+@theme {
+  --color-piste: #F5F4F1;
+  --color-asphalte: #0E0E10;
+  --color-rouge-depart: #FF3D1F;
+  --color-glow: #FF8A00;
+  --color-bleu-permis: #1A1F5E;
+  --color-blanc: #FFFFFF;
+  --color-gris-texte: #6B6B73;
+  --color-ligne: #E7E5E0;
+  --color-rouge-texte: #C42A10;
+  --font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-ui: 'Inter Tight', system-ui, sans-serif;
+  --font-body: Inter, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --radius-card: 24px;
+  --radius-pill: 999px;
+  --spacing-section: 104px;
+  --spacing-section-lg: 176px;
+  --ease-brand: cubic-bezier(.2,.7,.2,1);
+}
+/* usage: bg-piste text-asphalte, bg-rouge-depart (CTA only), font-display italic uppercase, py-section lg:py-section-lg */

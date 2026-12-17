@@ -1,0 +1,369 @@
+{
+  "$schema": "https://www.designtokens.org/TR/2025.10/format/",
+  "color": {
+    "$type": "color",
+    "piste": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9608,
+          0.9569,
+          0.9451
+        ],
+        "hex": "#F5F4F1"
+      },
+      "$description": "Background base, ~70% of any screen. Calm = feels fast."
+    },
+    "asphalte": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0549,
+          0.0549,
+          0.0627
+        ],
+        "hex": "#0E0E10"
+      },
+      "$description": "Text, black pill buttons, hero, FAQ, footer."
+    },
+    "rouge-depart": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.2392,
+          0.1216
+        ],
+        "hex": "#FF3D1F"
+      },
+      "$description": "Primary CTA and the one hot word/number. Max ~5% of a screen."
+    },
+    "glow": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          0.5412,
+          0.0
+        ],
+        "hex": "#FF8A00"
+      },
+      "$description": "Only inside the hero rim glow (red → orange). Never text, never fills."
+    },
+    "bleu-permis": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.102,
+          0.1216,
+          0.3686
+        ],
+        "hex": "#1A1F5E"
+      },
+      "$description": "Data, rankings, badges for schools/press. Trust touches only."
+    },
+    "blanc": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "hex": "#FFFFFF"
+      },
+      "$description": "Cards on piste."
+    },
+    "gris-texte": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4196,
+          0.4196,
+          0.451
+        ],
+        "hex": "#6B6B73"
+      },
+      "$description": "Secondary text, mono labels."
+    },
+    "ligne": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9059,
+          0.898,
+          0.8784
+        ],
+        "hex": "#E7E5E0"
+      },
+      "$description": "Hairlines and card borders."
+    },
+    "rouge-texte": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7686,
+          0.1647,
+          0.0627
+        ],
+        "hex": "#C42A10"
+      },
+      "$description": "Red text on light surfaces (chips) where #FF3D1F fails contrast."
+    }
+  },
+  "font": {
+    "$type": "fontFamily",
+    "display": {
+      "$value": [
+        "Barlow Condensed",
+        "Arial Narrow",
+        "sans-serif"
+      ],
+      "$description": "Hero only. Italic 800, UPPERCASE, leaning = motion."
+    },
+    "serif": {
+      "$value": [
+        "Instrument Serif",
+        "Georgia",
+        "serif"
+      ],
+      "$description": "Section headlines (h1/h2), Fastlane calm."
+    },
+    "ui": {
+      "$value": [
+        "Inter Tight",
+        "system-ui",
+        "sans-serif"
+      ],
+      "$description": "UI, buttons, wordmark, stats."
+    },
+    "body": {
+      "$value": [
+        "Inter",
+        "system-ui",
+        "sans-serif"
+      ],
+      "$description": "Body copy, 16px+ on mobile."
+    },
+    "mono": {
+      "$value": [
+        "JetBrains Mono",
+        "ui-monospace",
+        "monospace"
+      ],
+      "$description": "Labels, chips, step numbers, data. UPPERCASE, tracked."
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "4": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      }
+    },
+    "8": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    },
+    "12": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      }
+    },
+    "16": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    },
+    "20": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      }
+    },
+    "24": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    },
+    "32": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      }
+    },
+    "40": {
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      }
+    },
+    "48": {
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      }
+    },
+    "64": {
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      }
+    },
+    "104": {
+      "$value": {
+        "value": 104,
+        "unit": "px"
+      }
+    },
+    "176": {
+      "$value": {
+        "value": 176,
+        "unit": "px"
+      }
+    },
+    "section-mobile": {
+      "$value": "{space.104}"
+    },
+    "section-desktop": {
+      "$value": "{space.176}"
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "sm": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    },
+    "md": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    },
+    "card": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    },
+    "pill": {
+      "$value": {
+        "value": 999,
+        "unit": "px"
+      }
+    }
+  },
+  "duration": {
+    "$type": "duration",
+    "fast": {
+      "$value": {
+        "value": 150,
+        "unit": "ms"
+      }
+    },
+    "base": {
+      "$value": {
+        "value": 300,
+        "unit": "ms"
+      }
+    },
+    "slow": {
+      "$value": {
+        "value": 550,
+        "unit": "ms"
+      }
+    },
+    "rotate-interval": {
+      "$value": {
+        "value": 2500,
+        "unit": "ms"
+      }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "nav": {
+      "$value": {
+        "color": "#00000012",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 6,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 24,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "lift": {
+      "$value": {
+        "color": "#0000000f",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 2,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 8,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    }
+  },
+  "easing": {
+    "$type": "cubicBezier",
+    "standard": {
+      "$value": [
+        0.2,
+        0.7,
+        0.2,
+        1
+      ]
+    }
+  },
+  "semantic": {
+    "$type": "color",
+    "bg": {
+      "$value": "{color.piste}"
+    },
+    "text": {
+      "$value": "{color.asphalte}"
+    },
+    "cta": {
+      "$value": "{color.rouge-depart}"
+    },
+    "cta-secondary": {
+      "$value": "{color.asphalte}"
+    },
+    "muted": {
+      "$value": "{color.gris-texte}"
+    },
+    "data": {
+      "$value": "{color.bleu-permis}"
+    }
+  }
+}
