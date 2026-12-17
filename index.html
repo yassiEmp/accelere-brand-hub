@@ -1,0 +1,352 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accéléré · Brand Hub</title><meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Le système de marque officiel d'Accéléré. Stratégie, logo, couleurs, typo, composants, exports pour devs et agents IA.">
+<link rel="icon" href="assets/logo/mark-rouge.svg"><link rel="alternate" type="text/markdown" href="exports/DESIGN.md" title="DESIGN.md">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600;700&family=Barlow+Condensed:ital,wght@1,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F4F1;--ink:#0E0E10;--hot:#FF3D1F;--glow:#FF8A00;--navy:#1A1F5E;--mut:#6B6B73;--line:#E7E5E0;--rt:#C42A10;--sec:104px;--side:272px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{max-width:100%;display:block}
+.mono{font:600 11px/1.3 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+h1,h2{font-family:'Instrument Serif',serif;font-weight:400;letter-spacing:-.01em}
+h2{font-size:40px;line-height:1.05;margin:16px 0 24px}
+h3{font:700 20px/1.2 'Inter Tight',sans-serif;margin:32px 0 12px}
+p{max-width:64ch}p+p{margin-top:12px}
+.nw{white-space:nowrap}
+/* sidebar */
+.side{position:fixed;inset:0 auto 0 0;width:var(--side);background:#fff;border-right:1px solid var(--line);padding:24px 20px;overflow-y:auto;z-index:20;display:flex;flex-direction:column}
+.mark{display:flex;align-items:center;gap:8px;font:700 19px 'Inter Tight',sans-serif;text-decoration:none}.mark svg{width:26px}
+.meta{margin:12px 0 8px;font-size:13px;color:var(--mut);line-height:1.5}
+.grp{border-top:1px solid var(--line);padding:12px 0;margin-top:4px}
+.grp .mono{font-size:9.5px;margin:0 0 6px 2px;display:block}
+.side a.l{display:flex;gap:12px;padding:6px 8px;border-radius:10px;text-decoration:none;font:500 14.5px 'Inter Tight',sans-serif}
+.side a.l span{font:600 11px/22px 'JetBrains Mono';color:var(--mut);width:18px}
+.side a.l:hover{background:var(--bg)}.side a.l.on{background:var(--ink);color:#fff}.side a.l.on span{color:#ffffffaa}
+.side .dl{margin-top:auto;padding-top:16px}
+.btnk{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;border-radius:999px;padding:8px 8px 8px 16px;font:600 14px 'Inter Tight',sans-serif;text-decoration:none;white-space:nowrap;border:0;cursor:pointer}
+.btnk i{width:26px;height:26px;border-radius:50%;background:#2a2a2e;display:grid;place-items:center;font-style:normal;font-size:13px}
+.btnr{display:inline-flex;align-items:center;gap:12px;background:var(--hot);color:#fff;border-radius:999px;padding:10px 10px 10px 22px;font:600 17px 'Inter Tight';text-decoration:none;border:0;cursor:pointer}
+.btnr i{width:34px;height:34px;border-radius:50%;background:#ffffff40;display:grid;place-items:center;font-style:normal}
+.btnl{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font:600 13.5px 'Inter Tight';text-decoration:none;cursor:pointer;color:var(--ink)}
+/* mobile top bar */
+.top{display:none}
+main{margin-left:var(--side)}
+.wrap{max-width:960px;padding:0 48px;margin:0 auto}
+section.s{padding:var(--sec) 0 0}section.s:last-of-type{padding-bottom:var(--sec)}
+.card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px;margin-top:32px}
+.why{border-left:3px solid var(--ink);padding:2px 0 2px 16px;margin-top:16px;font-size:15px}
+.why b{font:700 11px 'JetBrains Mono';letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:2px}
+.why .src{color:var(--mut);font-size:13px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+/* hero */
+.hero{overflow:hidden;background:#0E0E10 url(img/f1blur.jpg) 38% center/cover;color:#fff;position:relative;min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;padding:48px 48px 96px;-webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 40px) no-repeat,var(--bell) bottom/100% 40px no-repeat;mask:linear-gradient(#000,#000) top/100% calc(100% - 40px) no-repeat,var(--bell) bottom/100% 40px no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,14,16,.85),rgba(14,14,16,.2) 70%),linear-gradient(0deg,#0E0E10 0,transparent 45%)}
+.hero>*{position:relative}
+.hero .mono{color:#ffffffb0}
+.fh{font:italic 800 clamp(48px,7vw,96px)/.98 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:12px 0 20px}.fh em{color:var(--hot);font-style:inherit}
+.hwrap{position:relative}.rim{position:absolute;left:0;width:100%;height:40px;bottom:0;pointer-events:none;overflow:visible}
+.intro{font-size:19px;line-height:1.5;margin-top:40px;max-width:58ch}
+.need{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px}
+.need a{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;font:600 15px/1.3 'Inter Tight'}
+.need a small{display:block;font:500 12px Inter;color:var(--mut);margin-top:4px}
+/* tables */
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:16px}
+th{font:600 10.5px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mut);text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.do,.dont{border-radius:16px;padding:20px;font-size:15px}.do{background:#fff;border:1px solid var(--line)}.dont{background:#EFEDE8}
+.do b,.dont b{font:700 11px 'JetBrains Mono';letter-spacing:.1em;display:block;margin-bottom:8px}.do b{color:#1b7a3a}.dont b{color:var(--rt)}
+.do li,.dont li{margin:6px 0 6px 18px}
+/* colour */
+.sw{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff;cursor:pointer;text-align:left;font:inherit;color:inherit;padding:0}
+.sw .c{height:120px}.sw div.t{padding:14px 16px}.sw b{font:700 16px 'Inter Tight';display:block}.sw code{font:600 12px 'JetBrains Mono';color:var(--mut)}
+.sw p{font-size:13px;margin-top:6px;color:#3a3a40}
+.ratio{display:flex;height:56px;border-radius:14px;overflow:hidden;margin-top:16px}.ratio div{display:grid;place-items:center;font:600 11px 'JetBrains Mono'}
+/* type */
+.spec{display:grid;grid-template-columns:180px 1fr;gap:16px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
+/* components */
+.demo{background:var(--bg);border-radius:16px;padding:24px;margin-top:16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.chip{font:600 11px 'JetBrains Mono';letter-spacing:.06em;background:#fff;border:1px solid #FFD2C8;color:var(--rt);border-radius:10px;padding:6px 9px;text-transform:uppercase}
+.stat b{font:600 26px 'JetBrains Mono';display:block}.stat span{font:600 10px 'JetBrains Mono';letter-spacing:.1em;color:var(--mut)}
+.tk{height:.95em;width:auto;display:inline-block;vertical-align:-.12em;margin:0 .06em}
+.muse{font:400 44px/1.1 'Instrument Serif'}
+.price{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;flex:1;min-width:200px}.price.hot{border:2px solid var(--hot)}
+.price .v{font:600 10px 'JetBrains Mono';letter-spacing:.1em;color:var(--mut)}.price .a{font:700 32px 'Inter Tight';margin:8px 0}
+.navpill{background:#fff;border-radius:999px;box-shadow:0 6px 24px rgba(0,0,0,.07);display:flex;justify-content:space-between;align-items:center;padding:8px 8px 8px 18px;width:100%;max-width:420px}
+.badge{background:#fff;border:2px solid var(--hot);border-radius:20px;padding:16px 18px;text-align:center;width:180px}.badge b{font:400 26px/1 'Instrument Serif';display:block;margin:6px 0}
+.ph{font:600 10px 'JetBrains Mono';letter-spacing:.08em;border:1px dashed #999;border-radius:6px;padding:3px 7px;color:var(--mut);display:inline-block}
+/* photo */
+.ph-grid{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-top:16px}.ph-grid img{border-radius:20px;width:100%;height:100%;object-fit:cover}
+.lbl{position:relative}.lbl span{position:absolute;left:12px;top:12px;font:600 10px 'JetBrains Mono';letter-spacing:.08em;background:#0E0E10cc;color:#fff;border-radius:6px;padding:4px 7px}
+/* spacing */
+.scale{display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap;margin-top:16px}.scale div{background:var(--ink);border-radius:3px}.scale small{display:block;font:600 10px 'JetBrains Mono';color:var(--mut);margin-top:6px;text-align:center}
+/* generator */
+.gen{display:grid;grid-template-columns:300px 1fr;gap:24px;margin-top:24px}
+.gen label{display:block;font:600 10.5px 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:16px 0 6px}
+.gen select,.gen input,.cw textarea{width:100%;font:500 15px Inter;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.gen canvas{width:100%;height:auto;border-radius:16px;background:#ddd;max-height:620px;object-fit:contain}
+.cvw{background:#EFEDE8;border-radius:20px;padding:16px;display:grid;place-items:center}
+pre{background:var(--ink);color:#EDEBE6;border-radius:16px;padding:20px;overflow-x:auto;font:500 12.5px/1.6 'JetBrains Mono';margin-top:12px;white-space:pre-wrap;word-break:break-word}
+.dlg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.dlc{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.dlc b{font:700 16px 'Inter Tight'}.dlc p{font-size:13.5px;color:#3a3a40;flex:1}.dlc .row{display:flex;gap:8px;flex-wrap:wrap}
+.toast{position:fixed;left:50%;top:20px;transform:translate(-50%,-80px);background:var(--ink);color:#fff;border-radius:999px;padding:10px 18px;font:600 14px 'Inter Tight';transition:transform .3s cubic-bezier(.2,.7,.2,1);z-index:50}
+.toast.on{transform:translate(-50%,0)}
+.foot{border-top:1px solid var(--line);margin-top:var(--sec);padding:32px 0 48px;font-size:13px;color:var(--mut)}
+@media(min-width:900px){h2{font-size:56px;margin:20px 0 32px}:root{--sec:176px}}
+@media(max-width:1099px){.side{display:none}.side.open{display:flex;width:100%;max-width:none;inset:60px 0 0 0;padding-top:12px}
+ main{margin:0}.top{display:flex;position:sticky;top:0;z-index:30;justify-content:space-between;align-items:center;padding:10px 16px;background:rgba(245,244,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);height:60px}
+ html{scroll-padding-top:72px}}
+@media(max-width:760px){.wrap{padding:0 20px}.hero{padding:32px 20px 88px;min-height:520px}.grid2,.grid3,.need,.dlg,.gen{grid-template-columns:1fr}.need{grid-template-columns:1fr 1fr}
+ .card{padding:24px;margin-top:24px}.spec{grid-template-columns:1fr;gap:4px}.muse{font-size:34px}.ph-grid{grid-template-columns:1fr}.intro{font-size:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style></head><body>
+<div class="top"><a class="mark" href="#start"><svg viewBox="0 0 24 24"><path d="M3 15h9l-2 3H1zM7 9h12l-2 3H5zM12 3h11l-2 3H10z" fill="#FF3D1F"/></svg>Accéléré</a><button class="btnk" id="menu" aria-expanded="false" aria-controls="side">Menu<i>≡</i></button></div>
+<aside class="side" id="side">
+ <a class="mark" href="#start"><svg viewBox="0 0 24 24"><path d="M3 15h9l-2 3H1zM7 9h12l-2 3H5zM12 3h11l-2 3H10z" fill="#FF3D1F"/></svg>Accéléré</a>
+ <div class="meta">Brand Hub · v1.0<br>Mis à jour : 17 déc. 2026</div>
+ <nav><div class="grp"><span class="mono">Accueil</span><a class="l" href="#start"><span>00</span>Accueil</a></div><div class="grp"><span class="mono">Commencer</span><a class="l" href="#structure"><span>01</span>Méthode</a><a class="l" href="#usage"><span>02</span>Utiliser le système</a></div><div class="grp"><span class="mono">Fondations</span><a class="l" href="#couleur"><span>03</span>Couleur</a><a class="l" href="#typo"><span>04</span>Typographie</a><a class="l" href="#espace"><span>05</span>Espacement &amp; grille</a><a class="l" href="#forme"><span>06</span>Rayon &amp; ombre</a><a class="l" href="#motion"><span>07</span>Motion</a><a class="l" href="#icones"><span>08</span>Icônes 3D</a></div><div class="grp"><span class="mono">Composants</span><a class="l" href="#boutons"><span>09</span>Bouton</a><a class="l" href="#chips"><span>10</span>Chip &amp; stat</a><a class="l" href="#nav"><span>11</span>Nav pill</a><a class="l" href="#cartes"><span>12</span>Cartes</a></div><div class="grp"><span class="mono">Patterns</span><a class="l" href="#hero"><span>13</span>Hero &amp; bord en cloche</a><a class="l" href="#etapes"><span>14</span>Road steps</a><a class="l" href="#echelle"><span>15</span>Échelle des formules</a><a class="l" href="#bento"><span>16</span>Bento histoires</a><a class="l" href="#carwipe"><span>17</span>Car-wipe</a><a class="l" href="#muse"><span>18</span>Titres à images</a></div><div class="grp"><span class="mono">Outils</span><a class="l" href="#generateur"><span>19</span>Générateur d'assets</a><a class="l" href="#copywriter"><span>20</span>Copywriter</a><a class="l" href="#exports"><span>21</span>Exports &amp; IA</a></div><div class="grp"><span class="mono">Contexte de marque</span><a class="l" href="#strategie"><span>22</span>Stratégie</a><a class="l" href="#voix"><span>23</span>Voix &amp; copy</a><a class="l" href="#logo"><span>24</span>Logo</a><a class="l" href="#photo"><span>25</span>Photo &amp; IA</a></div><div class="grp"><span class="mono">Suivi</span><a class="l" href="#ab"><span>26</span>Plan A/B</a><a class="l" href="#ouvert"><span>27</span>À confirmer &amp; journal</a></div></nav>
+ <div class="dl"><a class="btnk" href="exports/accelere-brand-everything.zip" download>Tout télécharger<i>↓</i></a></div>
+</aside>
+<main>
+<div class="hwrap" id="start">
+ <header class="hero">
+  <span class="mono">Design system · Accéléré · v1.0</span>
+  <div class="fh">Passe la 5e.<br><em>Le système<br>en entier.</em>nbsp;entier.</em></div>
+  <p style="max-width:46ch;color:#ffffffd0">Tout ce qu'il faut pour faire Accéléré pareil partout : site, app, pubs, vidéo, et agents IA. Chaque règle a son pourquoi.</p>
+ </header>
+ <svg class="rim" id="rim" viewBox="0 0 390 40" preserveAspectRatio="none" aria-hidden="true"></svg>
+</div>
+<div class="wrap">
+ <p class="intro">Accéléré vend le permis accéléré à Paris avec une auto-école agréée : <b>ton permis en 2&nbsp;semaines, pas en 8&nbsp;mois</b>. La marque doit donner l'envie de la vitesse et la confiance d'un parent qui paie 1&nbsp;799&nbsp;€. Ce hub est d'abord un <b>design system</b> : des fondations (tokens), des composants, des patterns, et comment les utiliser. La stratégie et la voix sont là comme contexte. Il est la source unique : si un fichier ailleurs dit autre chose, c'est ce hub qui a raison.</p>
+ <div class="need">
+  <a href="exports/accelere-logo-kit.zip" download>J'ai besoin du logo<small>SVG + icônes 3D, zip</small></a>
+  <a href="#usage">Je construis une page<small>Fondations → composants → patterns</small></a>
+  <a href="#generateur">Je fais un post<small>PNG aux bonnes tailles</small></a>
+  <a href="#exports">Je code / j'ai un agent IA<small>Tokens, Tailwind, DESIGN.md</small></a>
+ </div>
+
+<section class="s" id="structure"><span class="mono">01 · Méthode</span><h2>Comment ce hub est fait, et&nbsp;pourquoi</h2>
+ <p>On n'a pas copié un seul modèle. On a regardé ce que les meilleurs font de mieux, et on a gardé une idée de chacun.</p>
+ <div class="tw"><table><tr><th>Référence</th><th>Ce qu'on garde</th><th>Où</th></tr>
+ <tr><td><b>Linear, Stripe</b></td><td>Les fichiers d'abord : la plupart des gens viennent chercher un logo, pas lire.</td><td>Accueil</td></tr>
+ <tr><td><b>Frontify</b></td><td>L'accueil route par besoin (« j'ai besoin du logo »).</td><td>Accueil</td></tr>
+ <tr><td><b>Mailchimp</b></td><td>La voix en une page, avec des exemples à faire / à ne pas faire.</td><td>Voix &amp; copy</td></tr>
+ <tr><td><b>Uber</b></td><td>Des règles chiffrées (proportion de couleur, usage réservé).</td><td>Couleur : rouge ≤ 5&nbsp;%</td></tr>
+ <tr><td><b>Atlassian, Figma, Material</b></td><td>Deux niveaux de tokens : valeurs brutes, puis rôles (« cta », « data »). On choisit par rôle, jamais au hex.</td><td>Couleur, Exports</td></tr>
+ <tr><td><b>Relume</b></td><td>Montrer chaque token en vrai, sur une vraie section.</td><td>Composants</td></tr>
+ <tr><td><b>Brandpad</b></td><td>Clic pour copier, un zip en un clic.</td><td>Couleur, Exports</td></tr>
+ <tr><td><b>zeroheight</b></td><td>Tokens générés depuis une seule source, plus un journal des changements.</td><td>Utiliser le système, Journal</td></tr>
+ <tr><td><b>Stripe</b></td><td>Un badge prêt pour les partenaires.</td><td>Cartes : badge auto-écoles</td></tr>
+ <tr><td><b>Riverflow</b></td><td>Sidebar numérotée en groupes, grand hero sombre.</td><td>La navigation</td></tr>
+ <tr><td><b>Claude Design, Google Stitch</b></td><td>Une marque lisible par une IA : vue d'ensemble + règles toujours vraies, puis tokens, composants, usage.</td><td>Exports : DESIGN.md, SKILL.md, llms.txt</td></tr></table></div>
+ <div class="why"><b>Pourquoi cet ordre</b>Fondations → Composants → Patterns → Outils, puis le contexte de marque. C'est l'ordre dans lequel on construit : les tokens d'abord, puis les pièces qui les utilisent, puis les sections faites de ces pièces (comme Material, Atlassian, zeroheight). La stratégie et la voix viennent après, comme contexte : chaque règle du système a déjà son « pourquoi » juste à côté. <span class="src">Sources : brand.uber.com, atlassian.design, styleguide.mailchimp.com, polaris.shopify.com, m3.material.io, relume.io/style-guide, figma.com/using-the-figma-brand, frontify.com, brandpad.io, zeroheight.com, linear.app/brand, stripe.com/newsroom/brand-assets.</span></div>
+</section><section class="s" id="usage"><span class="mono">02 · Utiliser le système</span><h2>Comment utiliser et faire grandir le&nbsp;système</h2><p>Accéléré est un design system en trois couches. On construit toujours de bas en haut : un composant n'utilise que des tokens, un pattern n'utilise que des composants.</p><div class="tw"><table><tr><th>Couche</th><th>Ce que c'est</th><th>Exemple</th></tr><tr><td><b>1. Fondations (tokens)</b></td><td>Les valeurs brutes, puis leurs rôles. On code avec le rôle, jamais le hex.</td><td><code>color.rouge-depart</code> → rôle <code>cta</code></td></tr><tr><td><b>2. Composants</b></td><td>Les pièces : anatomie, variantes, états, code.</td><td>Bouton, chip, stat, nav pill, carte</td></tr><tr><td><b>3. Patterns</b></td><td>Des sections entières faites de composants, pour un but précis.</td><td>Hero, road steps, échelle des formules</td></tr></table></div><h3>Utiliser</h3><ol style="margin-left:20px"><li><b>Web :</b> importe <code>accelere.css</code> ou <code>accelere.tailwind.css</code>, puis <code>accelere-components.tsx</code>.</li><li><b>Mobile :</b> <code>accelere-theme.ts</code> dans l'app Expo.</li><li><b>Avec une IA :</b> donne-lui <code>DESIGN.md</code> ou installe le skill.</li><li><b>Avant de livrer :</b> passe la checklist ci-dessous.</li></ol><h3>Ajouter quelque chose</h3><ol style="margin-left:20px"><li>Cherche d'abord un composant qui existe. Une variante vaut mieux qu'un nouveau composant.</li><li>Un nouveau token seulement si une valeur revient au moins 3 fois. Ajoute-le dans <code>gen.py</code> (source unique), régénère, et tous les exports suivent.</li><li>Écris son « pourquoi » ici, avec la date dans le journal.</li><li>Jamais de nouvelle couleur d'accent. Le rouge reste seul.</li></ol><h3>Checklist avant livraison</h3><ul style="margin-left:20px"><li>Rouge seulement sur le CTA et un mot chaud ?</li><li>Un seul élément focal par écran ?</li><li>Aucun dégradé hors bord du hero et voiles photo ?</li><li>Chaque chiffre est vrai ou marqué « à confirmer » ?</li><li>390 px : pas de scroll horizontal, pas de mot orphelin ?</li><li>« Réduire les animations » : état final, rien ne bouge ?</li></ul><div class="why"><b>Pourquoi</b>Trois couches, c'est ce que font Material, Atlassian et Figma (valeurs → rôles → composants) : on change une valeur une fois, tout suit. Une seule source de tokens (comme zeroheight) empêche le site, l'app et les pubs de dériver. <span class=src>m3.material.io/foundations/design-tokens · atlassian.design/foundations · help.figma.com (variables)</span></div></section><section class="s" id="couleur"><span class="mono">03 · Couleur</span><h2>Une piste calme, un seul&nbsp;rouge</h2>
+ <p>Clique sur une couleur pour copier son hex.</p>
+ <div class="grid3" style="margin-top:24px" id="swatches"></div>
+ <h3>Proportions sur un écran</h3>
+ <div class="ratio"><div style="flex:70;background:#F5F4F1;border:1px solid var(--line)">PISTE 70%</div><div style="flex:20;background:#0E0E10;color:#fff">ASPHALTE 20%</div><div style="flex:5;background:#fff">5%</div><div style="flex:5;background:#FF3D1F;color:#fff">5%</div></div>
+ <div class="why"><b>Pourquoi le rouge ne dépasse pas 5&nbsp;%</b>Le rouge fait monter l'excitation et l'idée de victoire (Labrecque &amp; Milne 2012 ; Hill &amp; Barton 2005, Nature). Trop de rouge fait monter l'alerte et baisser la confiance (Elliot &amp; Maier 2014). Et l'élément qui est seul de sa couleur est celui qu'on remarque et clique (effet von Restorff). Donc : le bouton, et le mot chaud. Rien d'autre.</div>
+ <div class="why"><b>Pourquoi un fond clair</b>Les couleurs calmes font paraître une page plus rapide (Gorn et al. 2004, J. Marketing Research). Le tout-sombre fait « luxe » et peut effrayer un parent qui paie 1&nbsp;799&nbsp;€. Le sombre est réservé au hero, à la FAQ et au footer.</div>
+ <div class="why"><b>Pourquoi le bleu permis existe encore</b>Pour les chiffres, le classement et le badge des écoles : la presse et les écoles lisent le bleu comme « compétent ». Jamais pour un bouton.</div>
+ <h3>Contraste</h3>
+ <div class="tw"><table><tr><th>Paire</th><th>Ratio</th><th>Usage</th></tr>
+ <tr><td>Asphalte sur piste</td><td>18:1</td><td>Tout le texte</td></tr><tr><td>Gris texte sur piste</td><td>4.9:1</td><td>Texte secondaire</td></tr>
+ <tr><td>Blanc sur rouge départ</td><td>3.6:1</td><td>Boutons seulement : texte ≥ 16&nbsp;px gras</td></tr><tr><td>Rouge texte #C42A10 sur blanc</td><td>5.6:1</td><td>Chips, rouge en texte</td></tr></table></div>
+ <p style="margin-top:16px;font-size:14px;color:var(--mut)">Pas de dégradé, sauf la bordure lumineuse du hero (rouge → orange) et les voiles sur photo. Pas de violet, pas de look bleu-violet « IA ».</p>
+</section><section class="s" id="typo"><span class="mono">04 · Typographie</span><h2>Cinq polices, chacune son&nbsp;travail</h2>
+ <div class="spec"><span class="mono">Display · hero</span><div><div style="font:italic 800 56px/1 'Barlow Condensed';text-transform:uppercase">Ton permis en 2 semaines. <span style="color:var(--hot)">Pas en 8 mois.</span></div><p style="font-size:14px;color:var(--mut);margin-top:8px">Barlow Condensed italic 800, majuscules. Hero seulement. Lettres étroites et penchées = mouvement (comme Lamborghini et la police F1).</p></div></div>
+ <div class="spec"><span class="mono">Serif · titres</span><div><div style="font:400 48px/1.05 'Instrument Serif'">Comment ça se passe</div><p style="font-size:14px;color:var(--mut);margin-top:8px">Instrument Serif 400 · 40 px mobile, 56 px desktop. Le calme de Fastlane après l'adrénaline du hero.</p></div></div>
+ <div class="spec"><span class="mono">UI</span><div><div style="font:700 22px 'Inter Tight'">Mon plan en 2 min →</div><p style="font-size:14px;color:var(--mut);margin-top:8px">Inter Tight 500–800 : boutons, logo, interface.</p></div></div>
+ <div class="spec"><span class="mono">Texte</span><div><div style="font:400 17px/1.55 Inter">On te rappelle sous 24&nbsp;h pour caler ta date. 0&nbsp;€ à ce stade.</div><p style="font-size:14px;color:var(--mut);margin-top:8px">Inter 400, 16 px minimum sur mobile.</p></div></div>
+ <div class="spec"><span class="mono">Mono · labels</span><div><div class="mono" style="font-size:14px;color:var(--ink)">01 · Quiz · 2 min</div><p style="font-size:14px;color:var(--mut);margin-top:8px">JetBrains Mono 600, majuscules, espacé .12em. Un chiffre en mono se lit comme une mesure, pas du marketing.</p></div></div>
+ <h3>Échelle typographique</h3><div class="tw"><table><tr><th>Token</th><th>Police</th><th>Mobile</th><th>Desktop</th><th>Interligne</th></tr>
+<tr><td>display</td><td>Barlow Condensed italic 800</td><td>48</td><td>96</td><td>0.98</td></tr>
+<tr><td>h1</td><td>Instrument Serif 400</td><td>40</td><td>70</td><td>1.0</td></tr>
+<tr><td>h2</td><td>Instrument Serif 400</td><td>40</td><td>56</td><td>1.05</td></tr>
+<tr><td>h3</td><td>Inter Tight 700</td><td>20</td><td>20</td><td>1.2</td></tr>
+<tr><td>body</td><td>Inter 400</td><td>16</td><td>17</td><td>1.55</td></tr>
+<tr><td>button</td><td>Inter Tight 600</td><td>16</td><td>17</td><td>1</td></tr>
+<tr><td>label</td><td>JetBrains Mono 600 caps .12em</td><td>11</td><td>11</td><td>1.3</td></tr>
+<tr><td>stat</td><td>JetBrains Mono 600</td><td>22</td><td>26</td><td>1</td></tr></table></div><div class="why"><b>Pourquoi deux familles pour les titres</b>Le hero doit faire ressentir la vitesse en 50 ms (Lindgaard et al. 2006) : capitales étroites et penchées, comme Ferrari. Le reste de la page, là où on lit et décide, est calme : serif, comme Fastlane. Barlow ne sort jamais du hero, sinon tout crie.</div>
+</section><section class="s" id="espace"><span class="mono">05 · Espacement & grille</span><h2>De l'air, sur une échelle&nbsp;fixe</h2><div class="scale" id="scale"></div><div class="tw"><table><tr><th>Token</th><th>Mobile</th><th>Desktop ≥ 900</th></tr><tr><td>space.section</td><td>104</td><td>176</td></tr><tr><td>h2 marges (haut / bas)</td><td>16 / 24</td><td>20 / 32</td></tr><tr><td>card padding / gap</td><td>24 / 24</td><td>32 / 32</td></tr><tr><td>gouttière de page</td><td>20</td><td>48</td></tr><tr><td>largeur de lecture</td><td>64ch</td><td>64ch</td></tr></table></div><div class="why"><b>Pourquoi</b>Une échelle fixe évite les 13 px et 27 px au hasard qui font « bricolé ». De grands espaces entre sections = une seule chose à regarder à la fois (effet von Restorff), et une page calme paraît plus rapide (Gorn 2004).</div></section><section class="s" id="forme"><span class="mono">06 · Rayon & ombre</span><h2>Pilules, cartes rondes, presque pas d'ombre</h2><div class="tw"><table><tr><th>Token</th><th>Valeur</th><th>Usage</th></tr><tr><td>radius.sm</td><td>8 px</td><td>petits éléments, tags</td></tr><tr><td>radius.md</td><td>16 px</td><td>tuiles, champs, demos</td></tr><tr><td>radius.card</td><td>24 px</td><td>cartes, panneaux</td></tr><tr><td>radius.pill</td><td>999 px</td><td>boutons, chips, nav</td></tr><tr><td>shadow.nav</td><td>0 6px 24px rgba(0,0,0,.07)</td><td>nav pill seulement</td></tr><tr><td>shadow.lift</td><td>0 2px 8px rgba(0,0,0,.06)</td><td>pills posées sur une image</td></tr><tr><td>border</td><td>1px #E7E5E0</td><td>toutes les cartes</td></tr></table></div><div class="demo"><div style="width:72px;height:56px;background:#fff;border:1px solid var(--line);border-radius:8px"></div><div style="width:72px;height:56px;background:#fff;border:1px solid var(--line);border-radius:16px"></div><div style="width:72px;height:56px;background:#fff;border:1px solid var(--line);border-radius:24px"></div><div style="width:120px;height:44px;background:#fff;border-radius:999px;box-shadow:0 6px 24px rgba(0,0,0,.07)"></div></div><div class="why"><b>Pourquoi</b>Le design est plat : la profondeur vient du contraste piste/blanc/asphalte, pas des ombres. Les ombres lourdes font « template ». La pilule reprend Fastlane : une forme qui roule, toujours la même pour tout ce qui se clique.</div></section><section class="s" id="motion"><span class="mono">07 · Motion</span><h2>Ça suit ton doigt, ça ne bouge pas tout&nbsp;seul</h2>
+ <div class="tw"><table><tr><th>Token</th><th>Valeur</th><th>Usage</th></tr>
+ <tr><td>fast</td><td>150 ms</td><td>Hover, appui</td></tr><tr><td>base</td><td>300 ms</td><td>Ouverture de carte, menu</td></tr><tr><td>slow</td><td>550 ms</td><td>Entrées de section</td></tr><tr><td>rotate</td><td>2,5 s</td><td>Titre qui tourne</td></tr><tr><td>easing</td><td>cubic-bezier(.2,.7,.2,1)</td><td>Partout : démarre vite, se pose doux, sans rebond</td></tr></table></div>
+ <div class="demo"><button class="btnk" id="mvbtn">Voir l'easing<i>→</i></button><div style="flex:1;min-width:160px;height:8px;background:#fff;border-radius:99px;position:relative"><img id="mvcar" src="img/tok/f1.webp" alt="" style="height:36px;position:absolute;top:-14px;left:0;transition:left .55s cubic-bezier(.2,.7,.2,1)"></div></div>
+ <div class="why"><b>Pourquoi</b>Une vitesse décidée, pas joueuse : pas de rebond, pas d'animation qui tourne en boucle. Le car-wipe et la route suivent le scroll, donc c'est toi qui conduis. Avec « réduire les animations » : on montre l'état final, sans mouvement (et la route reste vide).</div>
+</section><section class="s" id="icones"><span class="mono">08 · Icônes 3D</span><h2>Des objets en argile, dans nos&nbsp;couleurs</h2>
+ <div class="demo" style="justify-content:space-around"><img src="img/tok/f1.webp" alt="F1" style="height:72px"><img src="img/tok/watch.webp" alt="Chrono" style="height:72px"><img src="img/tok/hg.webp" alt="Sablier" style="height:72px"><img src="img/tok/cal.webp" alt="Calendrier" style="height:72px"><img src="img/tok/phone.webp" alt="Téléphone" style="height:72px"><img src="img/tok/badge.webp" alt="Badge" style="height:72px"></div>
+ <p style="margin-top:16px">Style argile 3D, mat, asphalte + rouge départ + blanc cassé, lumière douce de face. Utilisées dans les titres (taille 0.95em) et les cartes. Jamais d'emoji à la place.</p>
+ <div class="why"><b>Pourquoi</b>Une petite image dans un mot se comprend plus vite que le mot (style Muse). Un seul set fait main dans nos couleurs fait marque ; des emoji font générique et changent selon le téléphone.</div>
+</section><section class="s" id="boutons"><span class="mono">09 · Bouton</span><h2>Bouton : une pilule, une&nbsp;flèche</h2><h3>Anatomie</h3><div class="demo"><span class="btnr">Mon plan en 2 min<i>→</i></span><span style="font-size:13.5px;color:var(--mut)">① pilule 999 · ② label Inter Tight 600, ≥ 16 px · ③ cercle flèche 34 px, blanc 25 %</span></div><h3>Variantes</h3><div class="tw"><table><tr><th>Variante</th><th>Quand</th><th>Aperçu</th></tr><tr><td><b>Primaire</b> rouge</td><td>L'action principale. Une par écran.</td><td><span class="btnr" style="font-size:15px">Mon plan<i>→</i></span></td></tr><tr><td><b>Nav / secondaire</b> noir</td><td>La nav pill, les actions secondaires.</td><td><span class="btnk">Mon plan<i>→</i></span></td></tr><tr><td><b>Lien</b> contour</td><td>Alternative calme (« ou nous écrire »).</td><td><span class="btnl">ou nous écrire →</span></td></tr></table></div><h3>États</h3><div class="tw"><table><tr><th>État</th><th>Règle</th></tr><tr><td>Repos</td><td>Comme ci-dessus.</td></tr><tr><td>Survol / appui</td><td>Le cercle avance de 2 px vers la droite, 150 ms. Pas de changement de couleur.</td></tr><tr><td>Focus clavier</td><td>Contour 2 px asphalte, décalé de 3 px (rouge sur rouge ne se voit pas).</td></tr><tr><td>Chargement</td><td>Le cercle tourne ; le label reste.</td></tr><tr><td>Désactivé</td><td>Opacité 40 %, pas de cercle. Rare : on préfère expliquer ce qui manque.</td></tr></table></div><div class="grid2" style="margin-top:24px"><div class="do"><b>✓ À FAIRE</b><ul><li>Un label qui dit ce qui se passe : « Être rappelé », « Mon plan en 2 min ».</li><li>Flèche dans un cercle sur chaque primaire.</li></ul></div><div class="dont"><b>✕ À ÉVITER</b><ul><li>Deux boutons rouges dans le même écran.</li><li>« Cliquez ici », « Envoyer », majuscules.</li><li>Barre de bouton collée en bas.</li></ul></div></div><pre id="cbtn">&lt;CtaButton href=&quot;#quiz&quot;&gt;Mon plan en 2 min&lt;/CtaButton&gt;
+&lt;PillButton href=&quot;#quiz&quot;&gt;Mon plan&lt;/PillButton&gt;</pre><p style="margin-top:8px"><button class="btnl" data-copy="cbtn">Copier le code</button></p><div class="why"><b>Pourquoi</b>Le rouge isolé est ce qu'on voit et clique (von Restorff), donc il n'y en a qu'un. La flèche dans un cercle dit « on avance » sur chaque bouton, comme chez Fastlane. Blanc sur rouge = 3.6:1, donc labels 16 px gras minimum.</div></section><section class="s" id="chips"><span class="mono">10 · Chip & stat</span><h2>Chips et chiffres en&nbsp;mono</h2><div class="demo"><span class="chip">Auto-école agréée</span><span class="chip">1 799 € tout compris</span><div class="stat"><b>2 sem.</b><span>JUSQU'À L'EXAMEN</span></div><div class="stat"><b>51 %</b><span>RÉUSSITE · <span class="ph">À CONFIRMER</span></span></div></div><h3>Anatomie</h3><p>Chip : JetBrains Mono 600, 11 px, majuscules, texte #C42A10 sur blanc, bord #FFD2C8, rayon 10. Stat : chiffre mono 22–26 px + label mono 9–10 px gris.</p><h3>Variantes et états</h3><div class="tw"><table><tr><th>Variante</th><th>Règle</th></tr><tr><td>Preuve</td><td>Un fait vrai et vérifiable.</td></tr><tr><td>À confirmer</td><td>Ajoute le tag pointillé « À CONFIRMER ». Obligatoire tant que la source manque.</td></tr><tr><td>Sur sombre</td><td>Fond blanc 10 %, texte blanc.</td></tr></table></div><div class="grid2" style="margin-top:24px"><div class="do"><b>✓ À FAIRE</b><ul><li>Max 3 chips sous un CTA.</li><li>Un chiffre + sa source (ex. « 2025 »).</li></ul></div><div class="dont"><b>✕ À ÉVITER</b><ul><li>Chips cliquables (ce ne sont pas des boutons).</li><li>Un chiffre inventé ou arrondi « pour faire bien ».</li></ul></div></div><pre id="cchip">&lt;Chip&gt;Auto-école agréée&lt;/Chip&gt;
+&lt;Stat value=&quot;51 %&quot; label=&quot;Réussite Paris 2025&quot; placeholder /&gt;</pre><p style="margin-top:8px"><button class="btnl" data-copy="cchip">Copier le code</button></p><div class="why"><b>Pourquoi</b>Un chiffre en mono se lit comme une mesure, pas comme du marketing (repris de Fastlane « 12,000+ REVIEWS READ »). Le tag « à confirmer » est dans le composant pour qu'on ne puisse pas l'oublier.</div></section><section class="s" id="nav"><span class="mono">11 · Nav pill</span><h2>La nav pill, seul CTA&nbsp;permanent</h2><div class="demo"><div class="navpill"><span class="mark" style="font-size:16px"><svg viewBox="0 0 24 24" style="width:22px"><path d="M3 15h9l-2 3H1zM7 9h12l-2 3H5zM12 3h11l-2 3H10z" fill="#FF3D1F"/></svg>Accéléré</span><span class="btnk">Mon plan<i>→</i></span></div></div><h3>Anatomie</h3><p>Pilule blanche 90 % + flou 10 px, collée à 10 px du haut, largeur max 820 px, shadow.nav. Gauche : logo. Droite : un bouton noir. Sur le hero sombre : fond blanc 10 %, texte blanc.</p><div class="grid2" style="margin-top:24px"><div class="do"><b>✓ À FAIRE</b><ul><li>Le CTA de la nav = la même action que le hero.</li></ul></div><div class="dont"><b>✕ À ÉVITER</b><ul><li>Menu hamburger avec 8 liens sur le site de vente.</li><li>Barre collée en bas, bandeau promo, pop-up.</li></ul></div></div><pre id="cnav">&lt;NavPill cta=&quot;Mon plan&quot; href=&quot;#quiz&quot; /&gt;</pre><p style="margin-top:8px"><button class="btnl" data-copy="cnav">Copier le code</button></p><div class="why"><b>Pourquoi</b>Fastlane garde un seul CTA visible tout le temps, en haut. Une barre en bas mange l'écran mobile et fait « promo ». Yassi l'a retirée partout.</div></section><section class="s" id="cartes"><span class="mono">12 · Cartes</span><h2>Cartes formule et&nbsp;badge</h2><h3>Carte formule</h3><div class="demo"><div class="price"><span class="v">VOITURE · 6 SEMAINES</span><div class="a">— €</div><span class="ph">PRIX À VALIDER</span></div><div class="price hot"><span class="v" style="color:var(--rt)">F1 · ACCÉLÉRÉ 2 SEMAINES</span><div class="a">1&nbsp;799&nbsp;€</div><span style="font-size:13px">Date d'examen garantie · moniteur dédié</span></div></div><p style="margin-top:12px">Anatomie : véhicule 3D · label mono (véhicule · durée) · prix Inter Tight 700 · 3–4 lignes ✓ · bouton noir. <b>Mise en avant :</b> bordure rouge pleine 2 px, une seule carte. États : repos, survol (shadow.lift), sélectionnée (bordure asphalte 2 px + ✓).</p><h3>Badge auto-écoles</h3><div class="demo"><div class="badge"><img src="img/tok/f1.webp" alt="" style="height:40px;margin:0 auto"><span class="mono" style="font-size:9px">PARIS 11e · 2025</span><b>Top 3 réussite</b><span class="mono" style="font-size:9px;color:var(--navy)">Accéléré · classement</span></div><span class="ph">EXEMPLE · DONNÉES À CONFIRMER</span></div><div class="grid2" style="margin-top:24px"><div class="do"><b>✓ À FAIRE</b><ul><li>Prix total, pas « dès ».</li><li>Badge toujours lié au classement et à sa méthode.</li></ul></div><div class="dont"><b>✕ À ÉVITER</b><ul><li>Bordure en dégradé (supprimée en v2).</li><li>Deux cartes mises en avant.</li></ul></div></div><div class="why"><b>Pourquoi</b>La bordure rouge unique fait de l'Accéléré la F1 de l'échelle. Le badge, comme les badges partenaires de Stripe, est un objet que les écoles ont envie d'afficher : il ressemble à un prix, pas à une pub, et rapporte des liens.</div></section><section class="s" id="hero"><span class="mono">13 · Pattern · Hero</span><h2>Le hero : Ferrari en haut, cloche&nbsp;rouge</h2><p>Photo F1 en filé plein cadre, voile asphalte, titre Barlow italique en capitales (dernière ligne rouge), un CTA rouge, chips dessous. Deux cadrages : <b>plan serré</b> (la voiture remplit l'écran) et <b>plan large</b> (plus de piste, plus de place au titre).</p><h3>Le bord en cloche</h3><p>Le hero finit par une courbe en cloche (masque SVG gaussien, plate aux bords, ~34 px au centre), tracée par une ligne rouge 2,6 px + lueur orange 10 px floutée. Dessous : la piste. C'est le haut de cette page.</p><pre id="chero">&lt;header className=&quot;relative&quot;&gt;
+  &lt;HeroPhoto src=&quot;/f1blur.jpg&quot; /&gt;
+  &lt;h1 className=&quot;font-display italic uppercase&quot;&gt;Ton permis en 2 semaines.&lt;br/&gt;&lt;em className=&quot;text-rouge-depart not-italic&quot;&gt;Pas en 8 mois.&lt;/em&gt;&lt;/h1&gt;
+  &lt;CtaButton href=&quot;#quiz&quot;&gt;Mon plan en 2 min&lt;/CtaButton&gt;
+  &lt;HeroRim /&gt;
+&lt;/header&gt;</pre><p style="margin-top:8px"><button class="btnl" data-copy="chero">Copier le code</button></p><div class="why"><b>Pourquoi</b>On juge un site en ~50 ms (Lindgaard 2006) : la photo en filé fait sentir la vitesse avant un mot. Sombre seulement en haut, parce que le tout-sombre fait « luxe » et inquiète un parent. La cloche vient de Fastlane : on a d'abord eu une bande grise avec une tache orange, puis un panneau clair par-dessus ; Yassi a demandé l'inverse, puis la vraie forme de Fastlane, en rouge → orange sans violet.</div></section><section class="s" id="etapes"><span class="mono">14 · Pattern · Road steps</span><h2>Comment ça se passe, sur une&nbsp;route</h2><p>Titre « Comment ça se passe », puis 4 étapes : 01 Quiz · 02 Appel · 03 Date garantie · 04 Formation. Chaque étape = carte 4:3 avec mini-interface 16:9 (quiz, appel entrant, confirmation « MARS 14 », timeline), numéro géant à 8 % derrière, label mono, titre, texte Inter. Une route vue du dessus relie les étapes ; une F1 descend au scroll et assombrit la route (asphalte 30 %). Variantes : <b>image d'abord</b> / <b>texte d'abord</b>.</p><div class="why"><b>Pourquoi</b>Structure copiée du site Smoni de Yassi (mesurée dans son CSS) parce qu'elle est très claire ; la ligne verticale devient une route pour rester dans la course. La route suit le scroll et ne bouge jamais seule. Remplissage asphalte, pas rouge : le rouge est pour les CTA.</div></section><section class="s" id="echelle"><span class="mono">15 · Pattern · Échelle des formules</span><h2>Trottinette → scooter → voiture →&nbsp;F1</h2><p>Les formules rangées par semaines jusqu'au permis, une carte formule par véhicule. L'Accéléré est la F1, seule mise en avant.</p><div class="why"><b>Pourquoi</b>Chez Fastlane chaque plan est un véhicule plus rapide : on comprend « plus » sans lire. Ici ça vend les 1 799 € comme « la F1 » avant qu'on lise le prix.</div></section><section class="s" id="bento"><span class="mono">16 · Pattern · Bento histoires</span><h2>Un bloc sombre pour les&nbsp;gens</h2><p>Layout Red Bull Racing : un bloc bleu nuit/asphalte, une grande tuile humaine (élève + moniteur), des petites tuiles avec titre court et bouton pilule rouge. Avant le tournage : image IA étiquetée « ambiance, pas un témoignage », tuile vidéo en placeholder.</p><div class="why"><b>Pourquoi</b>Les gens rendent la vitesse humaine. Un seul bloc sombre au milieu (comme la FAQ) garde la page claire.</div></section><section class="s" id="carwipe"><span class="mono">17 · Pattern · Car-wipe</span><h2>La F1 efface le problème</h2><p>Scène collante : l'ancienne phrase, la nouvelle cachée en <code>clip-path</code>, une F1 de profil liée au scroll. La nouvelle phrase apparaît juste derrière l'aileron. Paires : A « Ton permis dans 8 mois ? → Non. En 2 semaines. » · C « Jusqu'à 8 mois d'attente en Île-de-France. → Ou 2 semaines avec nous. » · B « Passe la 5e. » reste la signature.</p><p>Réduire les animations : la phrase finale, fixe.</p><div class="why"><b>Pourquoi</b>Port exact du hero <code>sf-carwipe</code> de smoni.fr, en version F1. À l'essai contre le hero fixe (voir Plan A/B) : on ne l'impose pas sans données.</div></section><section class="s" id="muse"><span class="mono">18 · Pattern · Titres à images</span><h2>Des images dans les&nbsp;mots</h2><div class="demo"><div class="muse">Ton <img class="tk" src="img/tok/badge.webp" alt="">permis en 2&nbsp;<img class="tk" src="img/tok/hg.webp" alt="">semaines</div></div><p style="margin-top:12px">Jetons 3D à 0.95em, collés au mot qui précède (pas de retour à la ligne entre les deux). La dernière phrase tourne toutes les 2,5 s, hauteur réservée.</p><div class="why"><b>Pourquoi</b>Style Muse : l'image porte le sens plus vite que le mot. Un set 3D maison, jamais d'emoji.</div></section><section class="s" id="generateur"><span class="mono">19 · Générateur d'assets</span><h2>Choisis un format, télécharge un&nbsp;PNG</h2>
+ <p>Tout est déjà dans la marque : polices, couleurs, marges sûres. Change juste le texte.</p>
+ <div class="gen">
+  <div>
+   <label for="gfmt">Format</label><select id="gfmt"></select>
+   <label for="gbg">Fond</label><select id="gbg"><option value="photo">Photo F1 (sombre)</option><option value="ink">Asphalte</option><option value="piste">Piste (clair)</option></select>
+   <label for="gl1">Ligne 1</label><input id="gl1" value="Ton permis en 2 semaines." maxlength="40">
+   <label for="gl2">Ligne chaude (rouge)</label><input id="gl2" value="Pas en 8 mois." maxlength="30">
+   <label for="gl3">Petit texte (mono)</label><input id="gl3" value="Passe la 5e · Paris" maxlength="40">
+   <p style="font-size:12.5px;color:var(--mut);margin-top:10px">« 8 mois » en pub : ajoute « jusqu'à » et la source dans le texte de la pub.</p>
+   <p style="margin-top:16px"><button class="btnr" id="gdl">Télécharger<i>↓</i></button></p>
+  </div>
+  <div class="cvw"><canvas id="gcv" width="1080" height="1350" aria-label="Aperçu de l'asset"></canvas></div>
+ </div>
+</section><section class="s" id="copywriter"><span class="mono">20 · Copywriter</span><h2>Des mots qui sonnent&nbsp;Accéléré</h2>
+ <div class="tw"><table><tr><th>Où</th><th>Exemple</th></tr>
+ <tr><td>Hero</td><td>Ton permis en 2&nbsp;semaines. Pas en 8&nbsp;mois.</td></tr><tr><td>CTA</td><td>Mon plan en 2&nbsp;min →</td></tr>
+ <tr><td>Réassurance</td><td>0&nbsp;€ aujourd'hui · rappel sous 24&nbsp;h</td></tr><tr><td>Peur</td><td>Peur de rater ? On cale l'examen quand tu es prêt.</td></tr>
+ <tr><td>Pub Meta</td><td>Jusqu'à 8&nbsp;mois d'attente pour une date d'examen à Paris. Chez nous : 2&nbsp;semaines, date garantie par écrit.</td></tr>
+ <tr><td>Parents (vous)</td><td>Une auto-école agréée, une date d'examen écrite, un paiement en plusieurs fois.</td></tr>
+ <tr><td>Écoles (vous)</td><td>Votre école est dans le top 3 à Paris 11e. Voici votre badge.</td></tr></table></div>
+ <h3>Prompt pour générer du copy dans la marque</h3>
+ <p>Colle-le dans Claude ou ChatGPT, remplace la dernière ligne.</p>
+ <pre id="prompt">Tu écris pour Accéléré (stage-permis-accelere-paris.com), le permis accéléré à Paris avec une auto-école agréée.
+Faits vrais (n'invente rien d'autre) : 1 799 € tout compris · 2 semaines · date d'examen garantie par écrit · moniteur dédié · paiement en plusieurs fois · rappel sous 24 h.
+À confirmer (ne jamais affirmer) : taux de réussite, note Google, examen inclus.
+Voix : un moniteur de confiance qui est aussi un grand frère. Direct, calme, des chiffres plutôt que des adjectifs. Phrases courtes avec un point. « tu » pour les élèves, « vous » pour parents/écoles/presse.
+Règles : « 8 mois » s'écrit « jusqu'à 8 mois » + source (Le Parisien, 11/10/2025). Pas de « !!! », pas de fausse urgence, pas de superlatif invérifiable, pas de faux témoignage. Nomme la peur, puis réponds-y. Signature : « Passe la 5e. »
+Donne 5 options, la plus courte d'abord.
+Demande : [ex. 3 accroches de pub Instagram pour les 18-20 ans]</pre>
+ <p style="margin-top:12px"><button class="btnk" data-copy="prompt">Copier le prompt<i>⧉</i></button></p>
+</section><section class="s" id="exports"><span class="mono">21 · Exports &amp; IA</span><h2>Ton métier, ton&nbsp;fichier</h2>
+ <p>Tous générés depuis une seule source de tokens, donc toujours d'accord entre eux.</p>
+ <div class="dlg" id="dlg"></div>
+ <h3>Pour les agents IA</h3>
+ <p><b>Claude Design :</b> il lit un repo, des fichiers ou un design system et le range en Vue d'ensemble, Tokens, Composants, Usage. Donne-lui le repo GitHub de ce hub ou <code>DESIGN.md</code>. <b>Claude Code / Agent Skills :</b> dézippe le skill dans <code>~/.claude/skills/</code>. <b>Google Stitch :</b> <code>DESIGN.md</code>. <b>Tout agent qui lit le web :</b> <a href="llms.txt">/llms.txt</a>.</p>
+ <div class="why"><b>Pourquoi ces formats</b>DTCG 2025.10 est le premier format stable de tokens (Figma, Tokens Studio, Style Dictionary le lisent). DESIGN.md met les tokens et les règles en prose dans un seul fichier qu'une IA lit d'un coup. SKILL.md fait appliquer la marque à Claude automatiquement. llms.txt dit aux agents où tout se trouve. <span class="src">designtokens.org/TR/2025.10 · github.com/google-labs-code/design.md · llmstxt.org · claude.com/docs/skills · support.claude.com (Claude Design) · ui.shadcn.com/docs/registry · tailwindcss.com/docs/theme</span></div>
+ <h3>Tailles pour les réseaux</h3><div class="tw"><table id="social"><tr><th>Format</th><th>Taille</th><th>Note</th></tr></table></div>
+</section><section class="s" id="strategie"><span class="mono">22 · Stratégie</span><h2>Rapide, et&nbsp;sérieux</h2>
+ <div class="grid2">
+  <div class="card" style="margin-top:0"><span class="mono">Pour qui</span><h3 style="margin-top:8px">Élèves 17–25 ans à Paris</h3><p>Qui veulent le permis vite : job, études, été. Et le parent qui paie souvent, qui veut savoir si c'est sérieux.</p></div>
+  <div class="card" style="margin-top:0"><span class="mono">La promesse</span><h3 style="margin-top:8px">2 semaines. Date d'examen garantie par écrit.</h3><p>1&nbsp;799&nbsp;€ tout compris, moniteur dédié, paiement en plusieurs fois.</p></div>
+ </div>
+ <h3>Positionnement : le coin vide</h3>
+ <div class="tw"><table><tr><th>Concurrent</th><th>Couleur</th><th>Ressenti</th><th>Prix affiché</th></tr>
+ <tr><td>Ornikar</td><td>Bleu #2750C2</td><td>App, ludique</td><td>« Permis en 15 jours » 1&nbsp;809,99&nbsp;€</td></tr>
+ <tr><td>Stych</td><td>Bleu + vert</td><td>Pas cher</td><td>dès 999&nbsp;€</td></tr>
+ <tr><td>En Voiture Simone</td><td>Bleu ciel</td><td>Cartoon</td><td>Promos</td></tr>
+ <tr><td>Lepermislibre</td><td>Rose</td><td>Jeune, prix bas</td><td>519&nbsp;€</td></tr>
+ <tr><td><b>Accéléré</b></td><td><b>Asphalte + rouge</b></td><td><b>Rapide + premium</b></td><td><b>1&nbsp;799&nbsp;€, tout compris</b></td></tr></table></div>
+ <div class="why"><b>Pourquoi</b>Quatre concurrents sur six sont en bleu, dans le coin « ludique / pas cher ». Personne ne tient « rapide + premium ». C'est notre place, et c'est cohérent avec un prix plus haut. <span class="src">Couleurs relevées sur les sites en direct, 17 déc. 2026.</span></div>
+ <div class="why"><b>Pourquoi « Accéléré » comme nom</b>C'est ce que les gens tapent dans Google, ça colle au domaine, et c'est la promesse. Un nom inventé coûterait des mois de SEO et de confiance qu'on n'a pas.</div>
+ <h3>Tagline</h3><p><b>Hero :</b> « Ton permis en <span style="color:var(--hot)">2&nbsp;semaines</span>. Pas en 8&nbsp;mois. » · <b>Signature :</b> « Passe la 5e. »</p>
+ <div class="why"><b>Pourquoi</b>Un chiffre précis fait plus vrai que « rapide » (effet de précision, Janiszewski &amp; Uy 2008). Le contraste avec l'attente habituelle est tout le pitch. « Passe la 5e » : trois mots que tout le monde connaît, qui parlent de conduite et de vie qui accélère.</div>
+</section><section class="s" id="voix"><span class="mono">23 · Voix &amp; copy</span><h2>Un moniteur de confiance, qui est aussi ton grand&nbsp;frère</h2>
+ <p>Direct, calme, des chiffres plutôt que des adjectifs. On dit <b>tu</b> aux élèves, <b>vous</b> aux parents, écoles et presse.</p>
+ <div class="grid2" style="margin-top:24px">
+  <div class="do"><b>✓ À FAIRE</b><ul><li>Ton permis en 2&nbsp;semaines.</li><li>1&nbsp;799&nbsp;€, tout compris.</li><li>On te rappelle sous 24&nbsp;h.</li><li>Peur de rater ? On cale l'examen quand tu es prêt.</li><li>Jusqu'à 8&nbsp;mois d'attente en Île-de-France (source).</li></ul></div>
+  <div class="dont"><b>✕ À ÉVITER</b><ul><li>Obtenez votre permis ultra rapidement !!!</li><li>Prix imbattable, contactez-nous pour un devis</li><li>Un conseiller reviendra vers vous dans les meilleurs délais</li><li>Ne laisse pas passer ta chance, offre limitée !</li><li>Le meilleur taux de réussite de France</li></ul></div>
+ </div>
+ <h3>Règles de copy</h3>
+ <div class="tw"><table><tr><th>Règle</th><th>Pourquoi</th></tr>
+ <tr><td>Phrases courtes, avec un point.</td><td>Ça sonne sûr de soi, comme Apple ou Porsche. Lisible sur mobile.</td></tr>
+ <tr><td>Chaque promesse a un chiffre ou une source.</td><td>Les parents et les écoles vérifient. Un chiffre faux tue la confiance pour de bon.</td></tr>
+ <tr><td>« 8 mois » s'écrit toujours « jusqu'à 8&nbsp;mois », avec la source.</td><td>C'est un maximum, pas une moyenne (moyenne nationale ~80 à 90 jours). Sources : Le Parisien, 11 oct. 2025 ; Sénat, question écrite de Catherine Dumas, 9 oct. 2025.</td></tr>
+ <tr><td>Pas de faux témoignages, pas de faux noms.</td><td>Illégal (pratique commerciale trompeuse) et ça se voit. Vrais élèves seulement, avec accord écrit.</td></tr>
+ <tr><td>Pas de fausse urgence : compte à rebours, « !!! », « offre limitée ».</td><td>Ça fait fuir les parents et les écoles partenaires.</td></tr>
+ <tr><td>Ce qui n'est pas confirmé porte « à confirmer ».</td><td>Taux de réussite, note Google, « examen inclus » : pas encore validés.</td></tr>
+ <tr><td>Pas de mot orphelin : « 24&nbsp;h », « 2&nbsp;semaines », « 1&nbsp;799&nbsp;€ » avec espace insécable.</td><td>Une ligne avec un mot seul fait bâclé.</td></tr></table></div>
+</section><section class="s" id="logo"><span class="mono">24 · Logo</span><h2>Trois barres qui penchent vers&nbsp;l'avant</h2>
+ <div class="grid3">
+  <div class="card" style="margin-top:0;text-align:center"><img src="assets/logo/wordmark-on-light.svg" alt="Wordmark Accéléré sur fond clair" style="width:100%;max-width:220px;margin:24px auto"><span class="mono">Sur clair</span></div>
+  <div class="card" style="margin-top:0;text-align:center;background:var(--ink)"><img src="assets/logo/wordmark-on-dark.svg" alt="Wordmark Accéléré sur fond sombre" style="width:100%;max-width:220px;margin:24px auto"><span class="mono" style="color:#ffffff90">Sur sombre</span></div>
+  <div class="card" style="margin-top:0;text-align:center"><img src="assets/logo/mark-rouge.svg" alt="Symbole Accéléré" style="width:72px;margin:16px auto"><span class="mono">Symbole seul · ≥ 16 px</span></div>
+ </div>
+ <div class="grid2" style="margin-top:24px">
+  <div class="do"><b>✓ À FAIRE</b><ul><li>Symbole toujours en rouge départ sur clair ou sombre ; en blanc ou asphalte seulement en une couleur (gravure, tampon).</li><li>Zone de protection = la hauteur d'une barre autour du logo.</li><li>Wordmark en Inter Tight 700, « Accéléré » avec ses accents.</li></ul></div>
+  <div class="dont"><b>✕ À ÉVITER</b><ul><li>Redresser, retourner ou étirer les barres.</li><li>Dégradé, ombre ou contour sur le logo.</li><li>Écrire « ACCELERE » sans accents ou en Barlow.</li><li>Poser le logo sur une photo chargée sans voile sombre.</li></ul></div>
+ </div>
+ <div class="why"><b>Pourquoi</b>Les barres qui penchent rappellent la police F1 et le passage de vitesse : la marque bouge même immobile. Trois barres = trois vitesses, ce qui reprend « Passe la 5e ». Le nom reste en texte simple pour que le SEO et la confiance viennent du mot lui-même.</div>
+ <p style="margin-top:16px"><a class="btnk" href="exports/accelere-logo-kit.zip" download>Kit logo (SVG + icônes)<i>↓</i></a></p>
+</section><section class="s" id="photo"><span class="mono">25 · Photo &amp; IA</span><h2>La photo, c'est la&nbsp;vitesse</h2>
+ <div class="ph-grid"><div class="lbl"><img src="img/f1blur.jpg" alt="F1 en filé, piste floue" loading="lazy"><span>IMAGE IA · AMBIANCE</span></div><div class="lbl"><img src="img/podcast.jpg" alt="Studio podcast, ambiance" loading="lazy"><span>IMAGE IA · PAS UN TÉMOIGNAGE</span></div></div>
+ <div class="grid2" style="margin-top:24px">
+  <div><h3 style="margin-top:0">Filé (panning)</h3><p>Le sujet net, le décor en traînées. On lit « vite » avant le moindre mot. Une seule couleur saturée : le sujet.</p><h3>Plan serré / plan large</h3><p>Serré : la voiture remplit l'écran, l'émotion. Large : plus de piste, plus de place pour le titre. Les deux vivent dans le hero.</p></div>
+  <div><h3 style="margin-top:0">Les gens</h3><p>Élèves et moniteurs, en bento (layout Red Bull Racing). Les gens rendent la vitesse humaine. Vrais visages seulement, avec autorisation de droit à l'image signée (un parent signe si l'élève a moins de 18 ans).</p><h3>Règles IA</h3><p>IA = ambiance seulement, toujours étiquetée « Image IA ». Jamais de visage IA avec un nom ou une citation. Pas d'isométrique, pas de violet, pas d'artefacts.</p></div>
+ </div>
+ <div class="why"><b>Pourquoi</b>Un visiteur juge un site en ~50 ms ; une photo en filé est la façon la plus rapide de sentir la vitesse. L'IA en attendant le tournage, mais étiquetée : un faux élève découvert coûterait toute la confiance. Le tournage prévu : 1 élève + son moniteur chez Dynastie, ~1 h, 2 micros-cravate.</div>
+</section><section class="s" id="ab"><span class="mono">26 · Plan A/B</span><h2>On teste, on ne devine&nbsp;pas</h2>
+ <div class="tw"><table><tr><th></th><th>Détail</th></tr>
+ <tr><td>Bras</td><td>Contrôle = hero fixe « Ton permis en 2 semaines. Pas en 8 mois. » · wipe-a = car-wipe paire A · wipe-c = car-wipe paire C. 34/33/33, collant par personne.</td></tr>
+ <tr><td>Mesure principale</td><td>Démarrages de quiz par visiteur sur l'accueil (<code>quiz_started</code> / <code>$pageview</code>).</td></tr>
+ <tr><td>Secondaires</td><td>Leads par visiteur, taux quiz → lead. Garde-fous : rebond, LCP mobile, taux de rappel.</td></tr>
+ <tr><td>Outil</td><td>PostHog Experiments, feature flag <code>hero-carwipe</code>.</td></tr>
+ <tr><td>Taille</td><td>~1&nbsp;800 visiteurs par bras (10&nbsp;% → 13&nbsp;%, 95&nbsp;% / 80&nbsp;%), ~5&nbsp;400 au total, au moins 14 jours. Pas d'arrêt avant.</td></tr>
+ <tr><td>Décision</td><td>On garde un wipe s'il bat le contrôle à ≥ 95&nbsp;% sur les quiz sans baisser les leads. Sinon, hero fixe (plus léger) et « Passe la 5e. » en signature.</td></tr></table></div>
+ <div class="why"><b>Pourquoi texte et format ensemble</b>Avec notre trafic, un test complet 2×2 prendrait des mois. Les leads en mesure principale demanderaient ~10× plus de visites.</div>
+</section><section class="s" id="ouvert"><span class="mono">27 · À confirmer &amp; journal</span><h2>Ce qui manque encore</h2>
+ <div class="tw"><table><tr><th>Élément</th><th>Statut</th><th>Qui</th></tr>
+ <tr><td>Nom légal et mentions de l'éditeur</td><td><span class="ph">À FOURNIR</span></td><td>Yassi</td></tr>
+ <tr><td>Formules et prix hors Accéléré (code, classique, 6 semaines)</td><td><span class="ph">À FOURNIR</span></td><td>Dynastie</td></tr>
+ <tr><td>Taux de réussite (51&nbsp;% est un exemple), note et nombre d'avis Google</td><td><span class="ph">À CONFIRMER</span></td><td>Dynastie / sources officielles</td></tr>
+ <tr><td>« Examen inclus »</td><td><span class="ph">À CONFIRMER</span></td><td>Dynastie</td></tr>
+ <tr><td>Témoignages réels (3 élèves)</td><td><span class="ph">À TOURNER</span></td><td>Tournage Dynastie</td></tr>
+ <tr><td>Photos sous licence (remplacer les images IA)</td><td><span class="ph">À ACHETER / TOURNER</span></td><td>—</td></tr>
+ <tr><td>Logo : dessin final des barres par un designer (v1 = construction simple)</td><td><span class="ph">V1</span></td><td>—</td></tr></table></div>
+ <h3>Journal</h3>
+ <div class="tw"><table><tr><th>Date</th><th>Changement</th></tr>
+ <tr><td class="nw">17 déc. 2026</td><td>v1.0 : hub publié. Direction Pole retenue (la Direction 2 « Grille » est abandonnée). Bord du hero en cloche rouge → orange. Barres collantes en bas supprimées partout. Promesse passée de 4 à 2 semaines.</td></tr></table></div>
+ <div class="foot">Accéléré Brand Hub · v1.0 · 17 déc. 2026 · Nove AI · Source : <a href="https://github.com/yassiEmp/accelere-brand-hub">github.com/yassiEmp/accelere-brand-hub</a> · <a href="llms.txt">llms.txt</a> · <a href="exports/DESIGN.md">DESIGN.md</a></div>
+</section>
+</div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const C=[["Piste","#F5F4F1","Fond de base, ~70 %. Calme = paraît rapide."],["Asphalte","#0E0E10","Texte, boutons noirs, hero, FAQ, footer."],["Rouge départ","#FF3D1F","Le CTA et le mot chaud. 5 % max."],["Glow","#FF8A00","Seulement dans la lueur du bord du hero."],["Bleu permis","#1A1F5E","Données, classement, badges. Jamais un bouton."],["Blanc","#FFFFFF","Cartes sur la piste."],["Gris texte","#6B6B73","Texte secondaire, labels mono."],["Ligne","#E7E5E0","Filets et bords de carte."],["Rouge texte","#C42A10","Rouge en texte sur fond clair (chips)."]];
+const toast=t=>{const e=document.getElementById('toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1600)};
+const cp=t=>{(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Copié'),()=>toast(t))};
+document.getElementById('swatches').innerHTML=C.map(c=>`<button class="sw" data-hex="${c[1]}"><div class="c" style="background:${c[1]}"></div><div class="t"><b>${c[0]}</b><code>${c[1]}</code><p>${c[2]}</p></div></button>`).join('');
+document.querySelectorAll('.sw').forEach(b=>b.onclick=()=>cp(b.dataset.hex));
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>cp(document.getElementById(b.dataset.copy).textContent));
+document.getElementById('scale').innerHTML=[4,8,12,16,20,24,32,40,48,64,104,176].map(s=>`<div style="background:none"><div style="width:${Math.min(s,48)}px;height:${Math.min(s,120)}px;background:#0E0E10;border-radius:3px;margin:auto"></div><small>${s}</small></div>`).join('');
+// bell rim + mask
+(function(){const p=[];for(let i=0;i<=100;i++){const x=i/100;p.push((x*390).toFixed(1)+','+(4+34*Math.exp(-(((x-.5)/.3)**2))).toFixed(2))}const c=p.join('L');
+const m=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 40" preserveAspectRatio="none"><path d="M0,0H390V${p[100].split(',')[1]}L${p.slice().reverse().join('L')}Z"/></svg>`;
+document.querySelector('.hero').style.setProperty('--bell',`url("data:image/svg+xml,${encodeURIComponent(m)}")`);
+document.getElementById('rim').innerHTML=`<defs><filter id="rb" x="-5%" y="-50%" width="110%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter></defs><path d="M${c}" fill="none" stroke="#FF8A00" stroke-opacity=".55" stroke-width="10" filter="url(#rb)" transform="translate(0,3)"/><path d="M${c}" fill="none" stroke="#FF3D1F" stroke-width="2.6" vector-effect="non-scaling-stroke" transform="translate(0,.6)"/>`})();
+// downloads
+const D=[["Tout le kit","accelere-brand-everything.zip","Tous les fichiers ci-dessous, logo et icônes compris.","Tout le monde"],["Design tokens (DTCG)","tokens.dtcg.json","Format W3C DTCG 2025.10. Couleurs, polices, espaces, rayons, motion, rôles.","Design system, Style Dictionary"],["Variables CSS","accelere.css","--acc-* + import des polices + réduction des animations.","Dev web"],["Tailwind v4","accelere.tailwind.css","Bloc @theme : bg-piste, bg-rouge-depart, font-display…","Dev web"],["Composants React","accelere-components.tsx","NavPill, CtaButton, PillButton, Chip, Stat, HeroRim (courbe en cloche).","Dev React / Next"],["Thème shadcn","shadcn-registry-item.json","registry:theme, à installer avec la CLI shadcn.","Dev shadcn"],["React Native / Expo","accelere-theme.ts","Couleurs, polices Expo Google Fonts, espaces, motion.","Dev mobile"],["Kit vidéo Remotion","accelere-remotion.tsx","Formats, presets motion, HeroTitle, LowerThird, CarWipe.","Vidéo / motion"],["Figma","figma-tokens.json","Format Tokens Studio, importable en variables Figma.","Designer"],["Tailles réseaux","social-sizes.json","8 formats avec zones sûres.","Social / ads"],["DESIGN.md","DESIGN.md","Tokens + règles en un fichier (format Google Stitch). À donner à n'importe quelle IA.","Agents IA"],["Skill Claude","accelere-brand-skill.zip","SKILL.md + DESIGN.md + tokens. À mettre dans ~/.claude/skills/.","Claude Code, Claude.ai"],["Kit logo","accelere-logo-kit.zip","Wordmark clair/sombre, symbole en 3 couleurs (SVG), 6 icônes 3D.","Tout le monde"]];
+document.getElementById('dlg').innerHTML=D.map(d=>`<div class="dlc"><span class="mono" style="font-size:9.5px">${d[3]}</span><b>${d[0]}</b><p>${d[2]}</p><div class="row"><a class="btnk" href="exports/${d[1]}" download>Télécharger<i>↓</i></a>${/\.(md|json|css|ts|tsx)$/.test(d[1])?`<a class="btnl" href="exports/${d[1]}" target="_blank">Voir</a>`:''}</div></div>`).join('');
+const S=[["Post Instagram / Facebook",1080,1350,"4:5, marge sûre 60 px"],["Story / Reel",1080,1920,"texte dans 1080×1420 (UI en haut/bas)"],["Post carré",1080,1080,"carrousels"],["Aperçu de lien (OG)",1200,630,"une ligne + logo"],["Bannière X",1500,500,"logo à gauche"],["Bannière LinkedIn",1584,396,"texte centre-droite (avatar à gauche)"],["Miniature YouTube",1280,720,"2 à 4 mots"],["Pub Meta paysage",1200,628,"CTA dans le texte de la pub"]];
+document.getElementById('social').innerHTML+=S.map(s=>`<tr><td>${s[0]}</td><td class="nw">${s[1]}×${s[2]}</td><td>${s[3]}</td></tr>`).join('');
+// generator
+const fm=document.getElementById('gfmt');fm.innerHTML=S.map((s,i)=>`<option value="${i}">${s[0]} · ${s[1]}×${s[2]}</option>`).join('');
+const cv=document.getElementById('gcv'),x=cv.getContext('2d'),photo=new Image();photo.src='img/f1blur.jpg';photo.onload=draw;
+const markP=new Path2D('M3 15h9l-2 3H1zM7 9h12l-2 3H5zM12 3h11l-2 3H10z');
+function fit(t,f,max,w){let s=max;do{x.font=f.replace('S',s+'px')}while(x.measureText(t).width>w&&--s>12);return s}
+function wrap(t,f,size,w){x.font=f.replace('S',size+'px');const o=[];let l='';for(const word of t.split(' ')){const tr=l?l+' '+word:word;if(x.measureText(tr).width>w&&l){o.push(l);l=word}else l=tr}o.push(l);return o}
+function draw(){const s=S[fm.value],W=s[1],H=s[2];cv.width=W;cv.height=H;const bg=document.getElementById('gbg').value,dark=bg!=='piste';
+ x.fillStyle=bg==='piste'?'#F5F4F1':'#0E0E10';x.fillRect(0,0,W,H);
+ if(bg==='photo'&&photo.complete){const r=Math.max(W/photo.width,H/photo.height),pw=photo.width*r,ph=photo.height*r;x.drawImage(photo,(W-pw)*.38,(H-ph)/2,pw,ph);let g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(14,14,16,.35)');g.addColorStop(.55,'rgba(14,14,16,.55)');g.addColorStop(1,'rgba(14,14,16,.92)');x.fillStyle=g;x.fillRect(0,0,W,H)}
+ const m=Math.round(Math.min(W,H)*.075),tall=H/W>1.5,safeT=tall?250:m,safeB=tall?H-250:H-m,u=Math.min(W,H);
+ // logo
+ const ls=u*.05;x.save();x.translate(m,safeT);x.scale(ls/24,ls/24);x.fillStyle='#FF3D1F';x.fill(markP);x.restore();
+ x.fillStyle=dark?'#fff':'#0E0E10';x.font=`700 ${ls*.78}px "Inter Tight"`;x.textBaseline='middle';x.fillText('Accéléré',m+ls*1.3,safeT+ls*.5);
+ // headline
+ const tw=W-2*m,l1=document.getElementById('gl1').value.toUpperCase(),l2=document.getElementById('gl2').value.toUpperCase(),f='italic 800 S "Barlow Condensed"';
+ let size=Math.round(Math.min(u*.16,H*.2));const maxLines=H/W<.5?2:4;let L1,L2;
+ for(;size>14;size-=2){L1=wrap(l1,f,size,tw);L2=l2?wrap(l2,f,size,tw):[];if((L1.length+L2.length)<=maxLines&&(L1.length+L2.length)*size*.98<(safeB-safeT)*.62)break}
+ const lh=size*.98,small=Math.max(14,Math.round(u*.028)),total=(L1.length+L2.length)*lh,y0=safeB-small*2.6-total;
+ x.textBaseline='top';x.font=f.replace('S',size+'px');x.fillStyle=dark?'#fff':'#0E0E10';L1.forEach((t,i)=>x.fillText(t,m,y0+i*lh));x.fillStyle='#FF3D1F';L2.forEach((t,i)=>x.fillText(t,m,y0+(L1.length+i)*lh));
+ x.font=`600 ${small}px "JetBrains Mono"`;x.fillStyle=dark?'rgba(255,255,255,.72)':'#6B6B73';const l3=document.getElementById('gl3').value.toUpperCase();x.letterSpacing=(small*.12)+'px';x.fillText(l3,m,safeB-small*1.2);x.letterSpacing='0px'}
+['gfmt','gbg','gl1','gl2','gl3'].forEach(i=>document.getElementById(i).addEventListener('input',draw));
+document.fonts&&document.fonts.ready.then(()=>Promise.all(['italic 800 40px "Barlow Condensed"','700 20px "Inter Tight"','600 14px "JetBrains Mono"'].map(f=>document.fonts.load(f)))).then(draw);draw();
+document.getElementById('gdl').onclick=()=>{const s=S[fm.value];cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`accelere-${s[1]}x${s[2]}.png`;a.click()},'image/png')};
+// motion demo
+document.getElementById('mvbtn').onclick=()=>{const c=document.getElementById('mvcar');c.style.left=c.style.left==='calc(100% - 50px)'?'0':'calc(100% - 50px)'};
+// menu + scrollspy
+const side=document.getElementById('side'),mb=document.getElementById('menu');mb.onclick=()=>{const o=side.classList.toggle('open');mb.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''};
+side.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{side.classList.remove('open');mb.setAttribute('aria-expanded',false);document.body.style.overflow=''}));
+const links=[...side.querySelectorAll('a.l')],io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('section.s,#start').forEach(s=>io.observe(s));
+</script></body></html>

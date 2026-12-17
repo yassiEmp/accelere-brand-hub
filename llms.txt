@@ -1,0 +1,24 @@
+# Accéléré Brand Hub
+
+> Official brand system for Accéléré (stage-permis-accelere-paris.com), the accelerated driving licence in Paris: "Ton permis en 2 semaines. Pas en 8 mois." Palette piste #F5F4F1 / asphalte #0E0E10 / rouge départ #FF3D1F (≤5%). Agents: read DESIGN.md first.
+
+Base URL: https://brand.stage-permis-accelere-paris.com
+
+## For AI agents
+- [DESIGN.md](https://brand.stage-permis-accelere-paris.com/exports/DESIGN.md): tokens + rules in one file (Google Stitch format)
+- [SKILL.md](https://brand.stage-permis-accelere-paris.com/exports/skill/accelere-brand/SKILL.md): Claude Agent Skill
+- [Skill folder zip](https://brand.stage-permis-accelere-paris.com/exports/accelere-brand-skill.zip): drop into ~/.claude/skills/
+
+## Tokens and code
+- [tokens.dtcg.json](https://brand.stage-permis-accelere-paris.com/exports/tokens.dtcg.json): W3C DTCG 2025.10
+- [accelere.css](https://brand.stage-permis-accelere-paris.com/exports/accelere.css): CSS variables
+- [accelere.tailwind.css](https://brand.stage-permis-accelere-paris.com/exports/accelere.tailwind.css): Tailwind v4 @theme
+- [shadcn-registry-item.json](https://brand.stage-permis-accelere-paris.com/exports/shadcn-registry-item.json): shadcn theme
+- [accelere-components.tsx](https://brand.stage-permis-accelere-paris.com/exports/accelere-components.tsx): React components
+- [accelere-theme.ts](https://brand.stage-permis-accelere-paris.com/exports/accelere-theme.ts): React Native / Expo
+- [accelere-remotion.tsx](https://brand.stage-permis-accelere-paris.com/exports/accelere-remotion.tsx): Remotion video kit
+- [figma-tokens.json](https://brand.stage-permis-accelere-paris.com/exports/figma-tokens.json): Figma / Tokens Studio
+
+## Optional
+- [Logo kit](https://brand.stage-permis-accelere-paris.com/exports/accelere-logo-kit.zip)
+- [Social sizes](https://brand.stage-permis-accelere-paris.com/exports/social-sizes.json)
