@@ -1,0 +1,133 @@
+{
+  "Accéléré/Core": {
+    "color/piste": {
+      "type": "color",
+      "value": "#F5F4F1",
+      "description": "Background base, ~70% of any screen. Calm = feels fast."
+    },
+    "color/asphalte": {
+      "type": "color",
+      "value": "#0E0E10",
+      "description": "Text, black pill buttons, hero, FAQ, footer."
+    },
+    "color/rouge-depart": {
+      "type": "color",
+      "value": "#FF3D1F",
+      "description": "Primary CTA and the one hot word/number. Max ~5% of a screen."
+    },
+    "color/glow": {
+      "type": "color",
+      "value": "#FF8A00",
+      "description": "Only inside the hero rim glow (red → orange). Never text, never fills."
+    },
+    "color/bleu-permis": {
+      "type": "color",
+      "value": "#1A1F5E",
+      "description": "Data, rankings, badges for schools/press. Trust touches only."
+    },
+    "color/blanc": {
+      "type": "color",
+      "value": "#FFFFFF",
+      "description": "Cards on piste."
+    },
+    "color/gris-texte": {
+      "type": "color",
+      "value": "#6B6B73",
+      "description": "Secondary text, mono labels."
+    },
+    "color/ligne": {
+      "type": "color",
+      "value": "#E7E5E0",
+      "description": "Hairlines and card borders."
+    },
+    "color/rouge-texte": {
+      "type": "color",
+      "value": "#C42A10",
+      "description": "Red text on light surfaces (chips) where #FF3D1F fails contrast."
+    },
+    "space/4": {
+      "type": "spacing",
+      "value": "4"
+    },
+    "space/8": {
+      "type": "spacing",
+      "value": "8"
+    },
+    "space/12": {
+      "type": "spacing",
+      "value": "12"
+    },
+    "space/16": {
+      "type": "spacing",
+      "value": "16"
+    },
+    "space/20": {
+      "type": "spacing",
+      "value": "20"
+    },
+    "space/24": {
+      "type": "spacing",
+      "value": "24"
+    },
+    "space/32": {
+      "type": "spacing",
+      "value": "32"
+    },
+    "space/40": {
+      "type": "spacing",
+      "value": "40"
+    },
+    "space/48": {
+      "type": "spacing",
+      "value": "48"
+    },
+    "space/64": {
+      "type": "spacing",
+      "value": "64"
+    },
+    "space/104": {
+      "type": "spacing",
+      "value": "104"
+    },
+    "space/176": {
+      "type": "spacing",
+      "value": "176"
+    },
+    "radius/sm": {
+      "type": "borderRadius",
+      "value": "8"
+    },
+    "radius/md": {
+      "type": "borderRadius",
+      "value": "16"
+    },
+    "radius/card": {
+      "type": "borderRadius",
+      "value": "24"
+    },
+    "radius/pill": {
+      "type": "borderRadius",
+      "value": "999"
+    },
+    "font/display": {
+      "type": "fontFamilies",
+      "value": "Barlow Condensed"
+    },
+    "font/serif": {
+      "type": "fontFamilies",
+      "value": "Instrument Serif"
+    },
+    "font/ui": {
+      "type": "fontFamilies",
+      "value": "Inter Tight"
+    },
+    "font/body": {
+      "type": "fontFamilies",
+      "value": "Inter"
+    },
+    "font/mono": {
+      "type": "fontFamilies",
+      "value": "JetBrains Mono"
+    }
+  }
+}

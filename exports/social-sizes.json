@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Instagram / Facebook post",
+    "size": "1080×1350",
+    "notes": "4:5 feed, safe zone 60px"
+  },
+  {
+    "name": "Instagram / TikTok story & reel",
+    "size": "1080×1920",
+    "notes": "keep text inside 1080×1420 (250px top/bottom UI)"
+  },
+  {
+    "name": "Square post",
+    "size": "1080×1080",
+    "notes": "carousels"
+  },
+  {
+    "name": "Open Graph / link preview",
+    "size": "1200×630",
+    "notes": "one line + mark, no small text"
+  },
+  {
+    "name": "X header",
+    "size": "1500×500",
+    "notes": "mark left, line centre"
+  },
+  {
+    "name": "LinkedIn banner",
+    "size": "1584×396",
+    "notes": "text centre-right (avatar covers left)"
+  },
+  {
+    "name": "YouTube thumbnail",
+    "size": "1280×720",
+    "notes": "2–4 words max, Barlow"
+  },
+  {
+    "name": "Meta ad landscape",
+    "size": "1200×628",
+    "notes": "CTA in copy, not baked in"
+  }
+]

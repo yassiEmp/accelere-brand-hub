@@ -1,0 +1,29 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "accelere-theme",
+  "type": "registry:theme",
+  "cssVars": {
+    "theme": {
+      "font-sans": "Inter, system-ui, sans-serif",
+      "font-heading": "'Instrument Serif', Georgia, serif",
+      "radius": "1.5rem"
+    },
+    "light": {
+      "background": "#F5F4F1",
+      "foreground": "#0E0E10",
+      "card": "#FFFFFF",
+      "card-foreground": "#0E0E10",
+      "primary": "#FF3D1F",
+      "primary-foreground": "#FFFFFF",
+      "secondary": "#0E0E10",
+      "secondary-foreground": "#FFFFFF",
+      "muted": "#EFEDE8",
+      "muted-foreground": "#6B6B73",
+      "accent": "#1A1F5E",
+      "accent-foreground": "#FFFFFF",
+      "border": "#E7E5E0",
+      "input": "#E7E5E0",
+      "ring": "#FF3D1F"
+    }
+  }
+}

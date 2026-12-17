@@ -1,0 +1,44 @@
+/* Accéléré brand tokens · CSS variables */
+@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600;700&family=Barlow+Condensed:ital,wght@1,800&display=swap");
+:root{
+  --acc-piste:#F5F4F1;
+  --acc-asphalte:#0E0E10;
+  --acc-rouge-depart:#FF3D1F;
+  --acc-glow:#FF8A00;
+  --acc-bleu-permis:#1A1F5E;
+  --acc-blanc:#FFFFFF;
+  --acc-gris-texte:#6B6B73;
+  --acc-ligne:#E7E5E0;
+  --acc-rouge-texte:#C42A10;
+  --acc-font-display:'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --acc-font-serif:'Instrument Serif', Georgia, serif;
+  --acc-font-ui:'Inter Tight', system-ui, sans-serif;
+  --acc-font-body:Inter, system-ui, sans-serif;
+  --acc-font-mono:'JetBrains Mono', ui-monospace, monospace;
+  --acc-space-4:4px;
+  --acc-space-8:8px;
+  --acc-space-12:12px;
+  --acc-space-16:16px;
+  --acc-space-20:20px;
+  --acc-space-24:24px;
+  --acc-space-32:32px;
+  --acc-space-40:40px;
+  --acc-space-48:48px;
+  --acc-space-64:64px;
+  --acc-space-104:104px;
+  --acc-space-176:176px;
+  --acc-radius-sm:8px;
+  --acc-radius-md:16px;
+  --acc-radius-card:24px;
+  --acc-radius-pill:999px;
+  --acc-dur-fast:150ms;
+  --acc-dur-base:300ms;
+  --acc-dur-slow:550ms;
+  --acc-dur-rotate-interval:2500ms;
+  --acc-ease:cubic-bezier(.2,.7,.2,1);
+  --acc-shadow-nav:0 6px 24px rgba(0,0,0,.07);
+  --acc-shadow-lift:0 2px 8px rgba(0,0,0,.06);
+  --acc-section:104px;
+}
+@media(min-width:900px){:root{--acc-section:176px}}
+@media(prefers-reduced-motion:reduce){:root{--acc-dur-fast:0ms;--acc-dur-base:0ms;--acc-dur-slow:0ms}}
